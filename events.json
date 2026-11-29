@@ -1,1 +1,55 @@
 
+{
+  "events": [
+    {
+      "slug": "shyampur-nvd-500-deliveries",
+      "title": "Touching 500+ Normal Vaginal Deliveries Milestones at Shyampur NVD Centre",
+      "date": "2026-09-03",
+      "image": "images/shyampur-nvd/cover.jpg",
+      "blocks": [
+        {
+          "type": "figure",
+          "src": "images/shyampur-nvd/image-01.jpg",
+          "caption": "Dr. Malalay Ahmadzai, Chief of Health, UNICEF, delivers an appreciation speech to Aalo Team"
+        },
+        {
+          "type": "paragraph",
+          "html": "Shyampur, located within Dhaka South City Corporation (DSCC), is a densely populated industrial area, primarily home to small- and medium-scale engineering and steel re-rolling mills. The area faces considerable environmental challenges, particularly air pollution, while its scattered communities have limited access to essential healthcare facilities."
+        },
+        {
+          "type": "paragraph",
+          "html": "Recognizing the healthcare needs of this underserved urban population, <strong>Aalo Clinic was established on 15 December 2021</strong> to provide accessible and essential healthcare services. Building on this initiative, a <strong>24/7 Midwifery-Led Normal Vaginal Delivery (NVD) Centre</strong> was established at the clinic on <strong>27 January 2025</strong>, creating a vital healthcare facility for pregnant women and their families in the surrounding communities."
+        },
+        {
+          "type": "paragraph",
+          "html": "Since its establishment, the centre has steadily gained the confidence of women and families across the wider underserved community. Demonstrating this growing trust and the commitment to quality maternal healthcare, the centre achieved a significant milestone of <strong>500+ Normal Vaginal Deliveries on 10 August 2026</strong>."
+        },
+        {
+          "type": "paragraph",
+          "html": "To mark this remarkable achievement, a commemorative celebration was held at Shyampur NVD Centre on <strong>3 September 2026</strong>. The occasion recognized the collective efforts, dedication, and professionalism of the entire clinic team, including the midwives and supporting staff, alongside the continued guidance and support of the project leadership and consortium."
+        },
+        {
+          "type": "imageRow",
+          "images": [
+            {
+              "src": "images/shyampur-nvd/image-02.jpg",
+              "caption": "The Clinic Manager on behalf of the midwives and the entire clinic team receives an appreciation letter from MD Abdus Salam, Consortium lead, PHD"
+            },
+            {
+              "src": "images/shyampur-nvd/image-03.jpg",
+              "caption": "UNICEF representatives with consortium members and other project staffs celebrate this achievement through a cake-cutting ceremony with the 500th Delivered baby."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "html": "The celebration was graced by <strong>Dr. Malalay Ahmadzai, Chief of Health, UNICEF</strong>, as the Chief Guest, while <strong>Md. Abdus Salam, MD, PHD, Consortium Lead</strong>, presided over the event."
+        },
+        {
+          "type": "highlight",
+          "html": "The event gallery captures the memorable moments of this milestone celebration, reflecting the collective pride and joy of everyone involved."
+        }
+      ]
+    }
+  ]
+}
