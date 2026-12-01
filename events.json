@@ -1,149 +1,47 @@
 {
-  "events": [
-     {
-      "slug": "dhalpur-nvd-500-safe-births",
-      "title": "Celebrating 500+ Safe Births: A Milestone of Commitment at Dhalpur NVD Centre",
-      "date": "2026-11-05",
-      "image": "assets/case-stories/events/dhalpur_nvd2.jpg",
-      "blocks": [
+  "slug": "dhalpur-nvd-500-safe-births",
+  "title": "Celebrating 500+ Safe Births: A Milestone of Commitment at Dhalpur NVD Centre",
+  "date": "2026-11-05",
+  "image": "assets/case-stories/events/dhalpur_nvd2.jpg",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "html": "Dhalpur, located within Dhaka South City Corporation (DSCC), is a densely populated urban area where residents face various socioeconomic and environmental challenges. The locality experiences infrastructure-related difficulties, including inadequate provision to essential healthcare services. Such challenges make accessing essential healthcare particularly difficult for pregnant women, mothers, and young children who need timely and appropriate medical support.",
+      "image": "assets/case-stories/events/dhalpur_nvd1.jpg",
+      "imagePosition": "right",
+      "imageCaption": "Dhalpur NVD Centre event"
+    },
+    {
+      "type": "paragraph",
+      "html": "Understanding the critical healthcare needs of this underserved urban population, Aalo Clinic began providing essential primary healthcare services to the Dhalpur community and its neighbouring areas in January 2022. Further strengthening its commitment to maternal and newborn health, a 24/7 Midwifery-Led Normal Vaginal Delivery (NVD) Centre was added with Dhalpur Aalo Clinic on 28 November 2024, offering women an accessible facility for skilled maternity care."
+    },
+    {
+      "type": "paragraph",
+      "html": "The midwifery-led services were introduced to ensure that pregnant women could access safe, quality, and professionally supported childbirth services at any time of the day or night and contribute to improving maternal and newborn health within the community. This NVD centre conducts routine antenatal and postnatal care, normal delivery, newborn care, and appropriate referral arrangements for cases requiring specialized medical attention. The Dhalpur NVD Centre has gradually gained the trust and confidence of the mothers in skilled, facility-based childbirth. The centre has recently achieved a significant milestone of 500+ Safe Normal Deliveries on 15 September 2026, which clearly demonstrated the dedication and professionalism of our midwives at large.",
+      "image": "assets/case-stories/events/dhalpur_nvd3.jpg",
+      "imagePosition": "left",
+      "imageCaption": "The Dhalpur Aalo Clinic team celebrating 500+ safe births"
+    },
+    {
+      "type": "imageRow",
+      "images": [
         {
-          "type": "paragraph",
-          "html": "Dhalpur, located within Dhaka South City Corporation (DSCC), is a densely populated urban area where residents face various socioeconomic and environmental challenges. The locality experiences infrastructure-related difficulties, including inadequate provision of essential healthcare services. Such challenges make accessing essential healthcare particularly difficult for pregnant women, mothers, and young children who need timely and appropriate medical support."
+          "src": "assets/case-stories/events/dhalpur_nvd3.jpg",
+          "caption": "The Dhalpur Aalo Clinic team celebrating the achievement of 500+ safe births."
         },
         {
-          "type": "paragraph",
-          "html": "Understanding the critical healthcare needs of this underserved urban population, <strong>Aalo Clinic began providing essential primary healthcare services to the Dhalpur community and its neighbouring areas in January 2022</strong>. Further strengthening its commitment to maternal and newborn health, a <strong>24/7 Midwifery-Led Normal Vaginal Delivery (NVD) Centre</strong> was added at Dhalpur Aalo Clinic on <strong>28 November 2024</strong>, offering women an accessible facility for skilled maternity care."
-        },
-        {
-          "type": "figure",
-          "src": "assets/case-stories/events/dhalpur_nvd2.jpg",
-          "caption": "Celebrating the milestone of 500+ safe births at Dhalpur NVD Centre."
-        },
-        {
-          "type": "paragraph",
-          "html": "The midwifery-led services were introduced to ensure that pregnant women could access safe, quality, and professionally supported childbirth services at any time of the day or night and contribute to improving maternal and newborn health within the community. This NVD centre conducts routine antenatal and postnatal care, normal delivery, newborn care, and appropriate referral arrangements for cases requiring specialized medical attention. The Dhalpur NVD Centre has gradually gained the trust and confidence of mothers in skilled, facility-based childbirth. The centre has recently achieved a <strong>significant milestone of 500+ Safe Normal Deliveries on 15 September 2026</strong>, which clearly demonstrated the dedication and professionalism of our midwives at large."
-        },
-        {
-          "type": "imageRow",
-          "images": [
-            {
-              "src": "assets/case-stories/events/dhalpur_nvd3.jpg",
-              "caption": "The Dhalpur Aalo Clinic team celebrating the achievement of 500+ safe births."
-            },
-            {
-              "src": "assets/case-stories/events/dhalpur_nvd1.jpg",
-              "caption": "Team members and guests gathered to commemorate the 500+ safe birth milestone."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "html": "To celebrate this achievement, a commemorative event was organized at Dhalpur NVD Centre on <strong>5 November 2026</strong>. The occasion brought together representatives from UNICEF, consortium leaders, and the Aalo Clinic team to recognize the collective efforts behind this achievement. The celebration was graced by <strong>Dr. Malalay Ahmadzai, Chief of Health, UNICEF</strong>, as the Chief Guest. <strong>Dr. Margub Aref Jahangir, Health Specialist, UNICEF</strong>, and <strong>Md. Abdus Salam, MD, PhD, Consortium Lead</strong>, attended as Special Guests and delivered their appreciation, marking the significance of the occasion."
-        },
-        {
-          "type": "highlight",
-          "html": "The milestone of 500+ safe births reflects the dedication of the Dhalpur NVD Centre team and their continued commitment to providing accessible, quality maternal and newborn healthcare to underserved urban communities."
+          "src": "assets/case-stories/events/dhalpur_nvd1.jpg",
+          "caption": "Team members and guests gathered to commemorate the 500+ safe birth milestone."
         }
       ]
     },
     {
-      "slug": "shyampur-nvd-500-deliveries",
-      "title": "Touching 500+ Normal Vaginal Deliveries Milestones at Shyampur NVD Centre",
-      "date": "2026-09-03",
-      "image": "assets/case-stories/events/dr_malalay_ahmadzai.jpg",
-      "blocks": [
-        {
-          "type": "figure",
-          "src": "assets/case-stories/events/dr_malalay_ahmadzai.jpg",
-          "caption": "Dr. Malalay Ahmadzai, Chief of Health, UNICEF, delivers an appreciation speech to Aalo Team"
-        },
-        {
-          "type": "paragraph",
-          "html": "Shyampur, located within Dhaka South City Corporation (DSCC), is a densely populated industrial area, primarily home to small- and medium-scale engineering and steel re-rolling mills. The area faces considerable environmental challenges, particularly air pollution, while its scattered communities have limited access to essential healthcare facilities."
-        },
-        {
-          "type": "paragraph",
-          "html": "Recognizing the healthcare needs of this underserved urban population, <strong>Aalo Clinic was established on 15 December 2021</strong> to provide accessible and essential healthcare services. Building on this initiative, a <strong>24/7 Midwifery-Led Normal Vaginal Delivery (NVD) Centre</strong> was established at the clinic on <strong>27 January 2025</strong>, creating a vital healthcare facility for pregnant women and their families in the surrounding communities."
-        },
-        {
-          "type": "paragraph",
-          "html": "Since its establishment, the centre has steadily gained the confidence of women and families across the wider underserved community. Demonstrating this growing trust and the commitment to quality maternal healthcare, the centre achieved a significant milestone of <strong>500+ Normal Vaginal Deliveries on 10 August 2026</strong>."
-        },
-        {
-          "type": "paragraph",
-          "html": "To mark this remarkable achievement, a commemorative celebration was held at Shyampur NVD Centre on <strong>3 September 2026</strong>. The occasion recognized the collective efforts, dedication, and professionalism of the entire clinic team, including the midwives and supporting staff, alongside the continued guidance and support of the project leadership and consortium."
-        },
-        {
-          "type": "imageRow",
-          "images": [
-            {
-              "src": "assets/case-stories/events/clinic_team.jpg",
-              "caption": "The Clinic Manager on behalf of the midwives and the entire clinic team receives an appreciation letter from MD Abdus Salam, Consortium lead, PHD"
-            },
-            {
-              "src": "assets/case-stories/events/clinic_team_cake_celebration.jpg",
-              "caption": "UNICEF representatives with consortium members and other project staffs celebrate this achievement through a cake-cutting ceremony with the 500th Delivered baby."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "html": "The celebration was graced by <strong>Dr. Malalay Ahmadzai, Chief of Health, UNICEF</strong>, as the Chief Guest, while <strong>Md. Abdus Salam, MD, PHD, Consortium Lead</strong>, presided over the event."
-        },
-        {
-          "type": "highlight",
-          "html": "The event gallery captures the memorable moments of this milestone celebration, reflecting the collective pride and joy of everyone involved."
-        }
-      ]
+      "type": "paragraph",
+      "html": "To celebrate this achievement, a commemorative event was organized at Dhalpur NVD Centre on 5 November 2026. The occasion brought together representatives from UNICEF, consortium leaders, and the Aalo Clinic team to recognize the collective efforts behind this achievement. The celebration was graced by Dr. Malalay Ahmadzai, Chief of Health, UNICEF, as the Chief Guest. Dr. Margub Aref Jahangir, Health Specialist, UNICEF, and Md. Abdus Salam, MD, PhD, Consortium Lead, attended as Special Guests and delivered their appreciation, marking the significance of the occasion."
     },
     {
-      "slug": "daily-star-aalo-clinics-changing-urban-healthcare",
-      "title": "Aalo clinics: Changing urban healthcare in Bangladesh",
-      "date": "2023-02-03",
-      "image": "assets/case-stories/image-01.jpg",
-      "link": "https://www.thedailystar.net/opinion/views/news/aalo-clinics-changing-urban-healthcare-bangladesh-3238151"
-    },
-    {
-      "slug": "high-level-visit-karail-aalo-clinic",
-      "title": "High-Level Visit to Karail Aalo Clinic...",
-      "date": "2025-03-13",
-      "image": "assets/case-stories/image-02.jpg",
-      "link": "https://buhn.org/high-level-visit-to-karail-aalo-clinic-a-milestone-for-urban-primary-health-care-in-bangladesh"
-    },
-    {
-      "slug": "influence-of-pilot-urban-primary-healthcare-model",
-      "title": "Influence of a pilot urban primary healthcare model...",
-      "date": "2025-10-14",
-      "image": "https://media.springernature.com/w158/springer-static/cover-hires/journal/12939?as=webp",
-      "link": "https://link.springer.com/article/10.1186/s12939-025-02622-z"
-    },
-    {
-      "slug": "karail-bostir-pashe-aalo-clinic",
-      "title": "কড়াইল বস্তির পাশে আলো ক্লিনিক",
-      "date": "2025-11-26",
-      "image": "assets/case-stories/image-05.jpg",
-      "link": "https://www.youtube.com/watch?v=PMya_CVZRSU"
-    },
-    {
-      "slug": "treatment-in-10-minutes-free",
-      "title": "Treatment in 10 minutes, free...",
-      "date": "2022-12-16",
-      "image": "assets/case-stories/image-03.jpg",
-      "link": "https://www.tbsnews.net/bangladesh/health/treatment-10-minutes-free-aalo-clinic-does-it-552890"
-    },
-    {
-      "slug": "karail-aalo-clinic-health-adviser-visit",
-      "title": "কড়াইলের আলো ক্লিনিক পরিদর্শন করলেন স্বাস্থ্য উপদেষ্টা",
-      "date": "2025-01-08",
-      "image": "assets/case-stories/image-06.webp",
-      "link": "https://www.jagonews24.com/health/news/993322"
-    },
-    {
-      "slug": "doctor-12-hours-6-minutes-per-patient",
-      "title": "চিকিৎসক থাকছেন ১২ ঘণ্টা, দেখছেন ৬ মিনিটের বেশি",
-      "date": "2022-12-27",
-      "image": "assets/case-stories/image-08.jpg",
-      "link": "https://www.youtube.com/watch?v=0tXS0QPW2N0"
+      "type": "highlight",
+      "html": "The milestone of 500+ safe births reflects the dedication of the Dhalpur NVD Centre team and their continued commitment to providing accessible, quality maternal and newborn healthcare to underserved urban communities."
     }
   ]
 }
