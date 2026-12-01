@@ -4,7 +4,7 @@
       "slug": "dhalpur-nvd-500-safe-births",
       "title": "Celebrating 500+ Safe Births: A Milestone of Commitment at Dhalpur NVD Centre",
       "date": "2026-11-05",
-      "image": "assets/case-stories/events/dhalpur_nvd_500.jpg",
+      "image": "assets/case-stories/events/dhalpur_nvd2.jpg",
       "blocks": [
         {
           "type": "paragraph",
@@ -16,7 +16,7 @@
         },
         {
           "type": "figure",
-          "src": "assets/case-stories/events/dhalpur_nvd_500_event.jpg",
+          "src": "assets/case-stories/events/dhalpur_nvd2.jpg",
           "caption": "Celebrating the milestone of 500+ safe births at Dhalpur NVD Centre."
         },
         {
@@ -27,11 +27,11 @@
           "type": "imageRow",
           "images": [
             {
-              "src": "assets/case-stories/events/dhalpur_nvd_team.jpg",
+              "src": "assets/case-stories/events/dhalpur_nvd3.jpg",
               "caption": "The Dhalpur Aalo Clinic team celebrating the achievement of 500+ safe births."
             },
             {
-              "src": "assets/case-stories/events/dhalpur_nvd_celebration.jpg",
+              "src": "assets/case-stories/events/dhalpur_nvd1.jpg",
               "caption": "Team members and guests gathered to commemorate the 500+ safe birth milestone."
             }
           ]
