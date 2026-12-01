@@ -1,5 +1,51 @@
 {
   "events": [
+     {
+      "slug": "dhalpur-nvd-500-safe-births",
+      "title": "Celebrating 500+ Safe Births: A Milestone of Commitment at Dhalpur NVD Centre",
+      "date": "2026-11-05",
+      "image": "assets/case-stories/events/dhalpur_nvd_500.jpg",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "html": "Dhalpur, located within Dhaka South City Corporation (DSCC), is a densely populated urban area where residents face various socioeconomic and environmental challenges. The locality experiences infrastructure-related difficulties, including inadequate provision of essential healthcare services. Such challenges make accessing essential healthcare particularly difficult for pregnant women, mothers, and young children who need timely and appropriate medical support."
+        },
+        {
+          "type": "paragraph",
+          "html": "Understanding the critical healthcare needs of this underserved urban population, <strong>Aalo Clinic began providing essential primary healthcare services to the Dhalpur community and its neighbouring areas in January 2022</strong>. Further strengthening its commitment to maternal and newborn health, a <strong>24/7 Midwifery-Led Normal Vaginal Delivery (NVD) Centre</strong> was added at Dhalpur Aalo Clinic on <strong>28 November 2024</strong>, offering women an accessible facility for skilled maternity care."
+        },
+        {
+          "type": "figure",
+          "src": "assets/case-stories/events/dhalpur_nvd_500_event.jpg",
+          "caption": "Celebrating the milestone of 500+ safe births at Dhalpur NVD Centre."
+        },
+        {
+          "type": "paragraph",
+          "html": "The midwifery-led services were introduced to ensure that pregnant women could access safe, quality, and professionally supported childbirth services at any time of the day or night and contribute to improving maternal and newborn health within the community. This NVD centre conducts routine antenatal and postnatal care, normal delivery, newborn care, and appropriate referral arrangements for cases requiring specialized medical attention. The Dhalpur NVD Centre has gradually gained the trust and confidence of mothers in skilled, facility-based childbirth. The centre has recently achieved a <strong>significant milestone of 500+ Safe Normal Deliveries on 15 September 2026</strong>, which clearly demonstrated the dedication and professionalism of our midwives at large."
+        },
+        {
+          "type": "imageRow",
+          "images": [
+            {
+              "src": "assets/case-stories/events/dhalpur_nvd_team.jpg",
+              "caption": "The Dhalpur Aalo Clinic team celebrating the achievement of 500+ safe births."
+            },
+            {
+              "src": "assets/case-stories/events/dhalpur_nvd_celebration.jpg",
+              "caption": "Team members and guests gathered to commemorate the 500+ safe birth milestone."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "html": "To celebrate this achievement, a commemorative event was organized at Dhalpur NVD Centre on <strong>5 November 2026</strong>. The occasion brought together representatives from UNICEF, consortium leaders, and the Aalo Clinic team to recognize the collective efforts behind this achievement. The celebration was graced by <strong>Dr. Malalay Ahmadzai, Chief of Health, UNICEF</strong>, as the Chief Guest. <strong>Dr. Margub Aref Jahangir, Health Specialist, UNICEF</strong>, and <strong>Md. Abdus Salam, MD, PhD, Consortium Lead</strong>, attended as Special Guests and delivered their appreciation, marking the significance of the occasion."
+        },
+        {
+          "type": "highlight",
+          "html": "The milestone of 500+ safe births reflects the dedication of the Dhalpur NVD Centre team and their continued commitment to providing accessible, quality maternal and newborn healthcare to underserved urban communities."
+        }
+      ]
+    },
     {
       "slug": "shyampur-nvd-500-deliveries",
       "title": "Touching 500+ Normal Vaginal Deliveries Milestones at Shyampur NVD Centre",
